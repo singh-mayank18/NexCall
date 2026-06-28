@@ -42,7 +42,7 @@ nexcall/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ayushsharma1603/nexcall-video-calling.git
+git clone https://github.com/singh-mayank18/NexCall.git
 ```
 
 ### 2. Setup Backend
@@ -93,9 +93,9 @@ This project is licensed under the [MIT License](LICENSE).
 ## 🔗 Connect
 
 - [Portfolio](https://ayush-devfolio.vercel.app/)
-- [LinkedIn](https://linkedin.com/in/ayush-sharma1603123)
-- [GitHub](https://github.com/ayushsharma1603)
+- [LinkedIn](https://www.linkedin.com/in/mayank-singh-2b3762256/)
+- [GitHub]([https://github.com/ayushsharma1603](https://github.com/singh-mayank18/NexCall))
 
 ---
 
-> Built with ❤️ by **Ayush Sharma**
+> Built with ❤️ by **Mayank Singh**
