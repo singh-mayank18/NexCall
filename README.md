@@ -94,7 +94,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 - [Portfolio](https://ayush-devfolio.vercel.app/)
 - [LinkedIn](https://www.linkedin.com/in/mayank-singh-2b3762256/)
-- [GitHub]([https://github.com/ayushsharma1603](https://github.com/singh-mayank18/NexCall))
+- [GitHub](https://github.com/ayushsharma1603](https://github.com/singh-mayank18/NexCall))
 
 ---
 
